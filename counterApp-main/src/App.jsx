@@ -1,8 +1,11 @@
 import Counter from "./counter";
+import "./App.css"; 
 
 function App(){
   return(
-    <Counter />
+    <div className="app-container">
+      <Counter />
+    </div>
   );
 }
 
